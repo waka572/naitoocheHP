@@ -1,0 +1,89 @@
+{
+  "$schema": "./practice-schedule.schema.json",
+  "sessions": [
+    {
+      "date": "2026-11-29",
+      "startTime": "09:00",
+      "endTime": "12:30",
+      "repertoire": ["チャイ5 三楽�?", "チャイ5 四楽�?"],
+      "type": "合�?",
+      "venue": {
+        "name": "アカ�?ミ�?�湯島 5階視�?�覚室",
+        "url": "https://maps.app.goo.gl/egAHidwSa2ETFBGu9"
+      },
+      "percussion": true
+    },
+    {
+      "date": "2026-12-05",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "repertoire": ["Friends forever", "チャイ5 四楽�?"],
+      "type": "合�?",
+      "venue": {
+        "name": "アカ�?ミ�?�湯島 5階視�?�覚室",
+        "url": "https://maps.app.goo.gl/egAHidwSa2ETFBGu9"
+      },
+      "percussion": true
+    },
+    {
+      "date": "2026-12-06",
+      "startTime": "09:00",
+      "endTime": "12:00",
+      "repertoire": ["チャイ5 二楽�?", "Friends forever"],
+      "type": "合�?",
+      "venue": {
+        "name": "プラ�?�?習志野 音楽室1",
+        "url": "https://share.google/tSBwdLe3q9j0xPZJv"
+      },
+      "percussion": false
+    },
+    {
+      "date": "2026-12-19",
+      "startTime": "18:00",
+      "endTime": "21:00",
+      "repertoire": ["チャイ5 三楽�?", "チャイ5 四楽�?"],
+      "type": "合�?",
+      "venue": {
+        "name": "プラ�?�?習志野 音楽室1",
+        "url": "https://share.google/tSBwdLe3q9j0xPZJv"
+      },
+      "percussion": false
+    },
+    {
+      "date": "2027-01-09",
+      "startTime": "09:00",
+      "endTime": "12:30",
+      "repertoire": ["全て"],
+      "type": "自主",
+      "venue": {
+        "name": "アカ�?ミ�?�湯島 5階視�?�覚室",
+        "url": "https://maps.app.goo.gl/egAHidwSa2ETFBGu9"
+      },
+      "percussion": true
+    },
+    {
+      "date": "2027-01-10",
+      "startTime": "18:00",
+      "endTime": "21:30",
+      "repertoire": ["全て"],
+      "type": "ゲネ�?�ロ",
+      "venue": {
+        "name": "アカ�?ミ�?�音羽",
+        "url": "https://maps.app.goo.gl/8eXniCdMn16VGWjh6"
+      },
+      "percussion": false
+    },
+    {
+      "date": "2027-01-11",
+      "startTime": "13:00",
+      "endTime": "17:30",
+      "repertoire": ["全て"],
+      "type": "ゲネ�?�ロ",
+      "venue": {
+        "name": "高�?�地区センター",
+        "url": "https://maps.app.goo.gl/Tz9wUeSWJkNXMZAbA"
+      },
+      "percussion": true
+    }
+  ]
+}

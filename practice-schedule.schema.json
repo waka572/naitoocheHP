@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "練習日�?",
+  "type": "object",
+  "required": ["$schema", "sessions"],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "const": "./practice-schedule.schema.json"
+    },
+    "sessions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["date", "repertoire", "type", "venue", "percussion"],
+        "additionalProperties": false,
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date"
+          },
+          "startTime": {
+            "type": "string",
+            "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "endTime": {
+            "type": "string",
+            "pattern": "^(?:[01][0-9]|2[0-3]):[0-5][0-9]$"
+          },
+          "repertoire": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "type": {
+            "type": "string",
+            "enum": ["合�?", "自主", "ゲネ�?�ロ"]
+          },
+          "venue": {
+            "type": "object",
+            "required": ["name"],
+            "additionalProperties": false,
+            "properties": {
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          },
+          "percussion": {
+            "type": "boolean"
+          }
+        },
+        "dependentRequired": {
+          "startTime": ["endTime"],
+          "endTime": ["startTime"]
+        }
+      }
+    }
+  }
+}
