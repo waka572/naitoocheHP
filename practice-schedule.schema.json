@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "練習日�?",
+  "title": "練習日程",
   "type": "object",
   "required": ["$schema", "sessions"],
   "additionalProperties": false,
@@ -37,7 +37,7 @@
           },
           "type": {
             "type": "string",
-            "enum": ["合�?", "自主", "ゲネ�?�ロ"]
+            "enum": ["合奏", "自主", "ゲネプロ"]
           },
           "venue": {
             "type": "object",
