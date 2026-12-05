@@ -2,18 +2,6 @@
   "$schema": "./practice-schedule.schema.json",
   "sessions": [
     {
-      "date": "2026-11-29",
-      "startTime": "09:00",
-      "endTime": "12:30",
-      "repertoire": ["チャイ5 三楽章", "チャイ5 四楽章"],
-      "type": "合奏",
-      "venue": {
-        "name": "アカデミー湯島 5階視聴覚室",
-        "url": "https://maps.app.goo.gl/egAHidwSa2ETFBGu9"
-      },
-      "percussion": true
-    },
-    {
       "date": "2026-12-05",
       "startTime": "18:00",
       "endTime": "21:00",
